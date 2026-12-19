@@ -7,7 +7,7 @@ homepage: https://transcriptfetch.com
 
 # TikTok transcripts (TranscriptFetch)
 
-Get TikTok transcripts (text plus timestamped segments) from TranscriptFetch, one at a time or many at once, and find the videos to fetch by search, profile or playlist.
+Get TikTok transcripts (text plus timestamped segments) from the TranscriptFetch [TikTok transcript API](https://transcriptfetch.com/tiktok-transcript-api), one at a time or many at once, and find the videos to fetch by search, profile or playlist.
 
 - API base: `$TRANSCRIPTFETCH_BASE_URL` if set, otherwise `https://transcriptfetch.com`. Below, `BASE` means that value.
 - Key: `$TRANSCRIPTFETCH_API_KEY`. Every request sends `Authorization: Bearer $TRANSCRIPTFETCH_API_KEY`.
